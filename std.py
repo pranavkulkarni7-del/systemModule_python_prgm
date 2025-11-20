@@ -1,5 +1,5 @@
 import sys
-if len(sys.argv) !=3;
+if len(sys.argv) !=3:
   print("usage: python student.py <name> <roll>")
   sys.exit(1)
 
